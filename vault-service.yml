@@ -4,6 +4,14 @@ server:
 spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/razorpay-vault-db
+    
+resilience4j:
+  thread-pool-bulkhead:
+    instances:
+      vault-card-processor:
+        core-thread-pool-size: 5
+        max-thread-pool-size: 10
+        queue-capacity: 20
 
 vault:
   master-key: NqcfbJG1zkOfBsNF/wPmlLA7aaOvh9RCHTYYgY/9A2Q=
