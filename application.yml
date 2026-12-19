@@ -11,7 +11,7 @@ spring:
         dialect: org.hibernate.dialect.PostgreSQLDialect
   datasource:
     hikari:
-      maximum-pool-size: 50
+      maximum-pool-size: 100
     username: postgres
     password: root
     driver-class-name: org.postgresql.Driver
